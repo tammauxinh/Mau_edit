@@ -7,6 +7,7 @@ Kho tài nguyên edit video cho project **Mẩu xinh**: kênh TikTok @hi.tammau 
 | Thư mục | Nội dung |
 |---|---|
 | `sfx/` | 320 hiệu ứng âm thanh (WAV 48 kHz/24-bit), chia 28 nhóm. Tra nhanh ở `sfx/catalogue.md` |
+| `sfx/pixabay/` | 19 SFX thu thật từ Pixabay (glitch, whoosh cinematic, riser, impact bass, pop…). Xem `manifest.json` |
 | `fonts/` | Font hay dùng |
 | `lottie/` | Animation Lottie (.json) |
 | `templates/` | Template graphic/motion tái sử dụng |
@@ -30,3 +31,4 @@ Kho tài nguyên edit video cho project **Mẩu xinh**: kênh TikTok @hi.tammau 
 ## Giấy phép
 
 - `sfx/`: CC0 1.0, nguồn [wyzowl/sfx-kit](https://github.com/wyzowl/sfx-kit). Dùng tự do, không cần ghi nguồn
+- `sfx/pixabay/`: Pixabay Content License, lấy từ bộ skill của [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes). Dùng tự do, không bắt buộc ghi nguồn
