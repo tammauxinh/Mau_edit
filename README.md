@@ -1,6 +1,6 @@
 # Mẩu edit
 
-Kho tài nguyên edit video cho project **Mẩu xinh**. Mọi thành phẩm đều dùng để ráp trong **CapCut**.
+Kho tài nguyên edit video cho project **Mẩu xinh**: kênh TikTok @hi.tammau và video cá nhân. Mọi thành phẩm đều dùng để ráp trong **CapCut**.
 
 ## Cấu trúc
 
@@ -16,14 +16,13 @@ Kho tài nguyên edit video cho project **Mẩu xinh**. Mọi thành phẩm đ�
 
 - **Khung hình:** 9:16, xuất 1080×1920, 30fps (cần nét hơn dùng 1440×2560)
 - **Safe zone TikTok** (trên khung 1080×1920): chừa ~150px phía trên, ~450px phía dưới, ~150px mép phải
-- **Không để text che mặt mẫu.** Cảnh before–after chia trên/dưới thì đặt text giữa hai khuôn mặt
+- **Không để text che mặt người/nhân vật chính**
 - **Giữ nguyên màu video gốc**, không chỉnh màu nếu không được yêu cầu
-- **Cảnh graphic 2D/3D:** chừa góc trống phía dưới (trái hoặc phải) để ghép video bác sĩ
 - **Không lặp lại style cũ**, mỗi video một hướng mới, bám trend
 
 ## Kênh @hi.tammau
 
-- Chủ đề anime, khán giả Gen Z. Không dùng màu/font của Đông Đô
+- Chủ đề anime, khán giả Gen Z
 - Clip vui: nhịp nhanh, chữ to, meme, hiệu ứng trend
 - Clip phân tích: chia phần rõ ràng, có text/graphic minh họa
 - Ưu tiên voice-over bình luận và trích đoạn ngắn để tránh bị tắt tiếng hoặc gỡ vì bản quyền
