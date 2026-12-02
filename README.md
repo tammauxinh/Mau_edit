@@ -10,7 +10,7 @@ Kho tài nguyên edit video cho project **Mẩu xinh**. Mọi thành phẩm đ�
 | `fonts/` | Font hay dùng |
 | `lottie/` | Animation Lottie (.json) |
 | `templates/` | Template graphic/motion tái sử dụng |
-| `references/` | Video/ảnh mẫu tham khảo phong cách |
+| `references/` | Video/ảnh mẫu tham khảo phong cách, danh mục 85 hiệu ứng aislop.vn (`aislop-effects.md`) |
 
 ## Quy tắc chung
 
